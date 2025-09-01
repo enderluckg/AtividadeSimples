@@ -1,0 +1,20 @@
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.exe.config
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.exe
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.pdb
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.AssemblyReference.cache
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.Form1.resources
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.Properties.Resources.resources
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.GenerateResource.cache
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.CoreCompileInputs.cache
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.exe
+H:\LogP\Terceira Etapa\Forms\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.pdb
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.exe.config
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.exe
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\bin\Debug\Atividade1a4metodos.pdb
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.AssemblyReference.cache
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.Form1.resources
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.Properties.Resources.resources
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.GenerateResource.cache
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.csproj.CoreCompileInputs.cache
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.exe
+C:\Users\Lucas Salman Resende\Downloads\arquivos_01-09-25_19h17\Atividade1a4metodos\Atividade1a4metodos\obj\Debug\Atividade1a4metodos.pdb
